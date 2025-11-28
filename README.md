@@ -1,0 +1,2 @@
+# Assignemnt_mexico_academic_minor
+Assignemnt_mexico_academic_minor
